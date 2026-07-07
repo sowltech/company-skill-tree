@@ -1,0 +1,22 @@
+{
+  "strategy_metadata": {
+    "system_name": "example",
+    "asset_class": "PERPETUAL_FUTURES",
+    "benchmark_ticker": "BTC",
+    "market_regime": "SIDEWAYS_COMPRESSION"
+  },
+  "risk_engine": {
+    "risk_per_trade_pct": 1,
+    "leverage_multiplier": 1,
+    "drawdown_controls": {
+      "daily_loss_limit_usd": 0,
+      "max_peak_to_trough_drawdown_pct": 5,
+      "no_trade_conditions": ["Data unavailable", "Exchange outage"]
+    }
+  },
+  "execution_workflows": {
+    "execution_type": "MANUAL_SOP_TRIGGER",
+    "exchange_risk_checks": ["Depth check", "Funding check", "Latency check"]
+  }
+}
+
